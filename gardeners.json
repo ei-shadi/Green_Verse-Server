@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Greenfield",
+    "age": 38,
+    "gender": "Female",
+    "location": "Portland, OR",
+    "bio": "Permaculture enthusiast with 10+ years in organic gardening.",
+    "experiences": ["Organic gardening", "Composting", "Permaculture design"],
+    "image": "https://img.freepik.com/free-photo/waist-up-portrait-handsome-serious-unshaven-male-keeps-hands-together-dressed-dark-blue-shirt-has-talk-with-interlocutor-stands-against-white-wall-self-confident-man-freelancer_273609-16320.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "active gardener",
+    "totalSharedTips": 15
+  },
+  {
+    "id": 2,
+    "name": "Ravi Patel",
+    "age": 42,
+    "gender": "Male",
+    "location": "Austin, TX",
+    "bio": "Expert in vertical and hydroponic gardening techniques.",
+    "experiences": ["Hydroponics", "Aquaponics", "Indoor vertical gardens"],
+    "image": "https://img.freepik.com/free-photo/close-up-outdoors-portrait-beautiful-cheerful-bearded-caucasian-farmer-blue-shirt-gloves-smiling-working-with-garden-tools-his-farm-near-countryside-house_176420-19905.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "active gardener",
+    "totalSharedTips": 22
+  },
+  {
+    "id": 3,
+    "name": "Lena Morfin",
+    "age": 34,
+    "gender": "Female",
+    "location": "Berlin, Germany",
+    "bio": "Urban gardening advocate and rooftop grower.",
+    "experiences": ["Urban rooftop gardens", "Composting", "Plant recycling"],
+    "image": "https://img.freepik.com/premium-photo/this-serene-picturesque-illustration-young-woman-is-depicted-enjoying-camping-trip-amids_882186-26189.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "active gardener",
+    "totalSharedTips": 18
+  },
+  {
+    "id": 4,
+    "name": "Carlos Mendez",
+    "age": 46,
+    "gender": "Male",
+    "location": "Barcelona, Spain",
+    "bio": "Community garden leader and sustainability educator.",
+    "experiences": ["Composting education", "Sustainable garden management", "Community organization"],
+    "image": "https://img.freepik.com/free-photo/girl-with-bike_1157-7700.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "active gardener",
+    "totalSharedTips": 12
+  },
+  {
+    "id": 5,
+    "name": "Fatima Noor",
+    "age": 31,
+    "gender": "Female",
+    "location": "Nairobi, Kenya",
+    "bio": "Focuses on medicinal and native plants.",
+    "experiences": ["Herbal gardens", "Traditional remedies", "Native plant preservation"],
+    "image": "https://img.freepik.com/free-photo/smiling-young-beautiful-girl-pointing-right-side-with-copy-space_141793-92529.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "active gardener",
+    "totalSharedTips": 20
+  },
+  {
+    "id": 6,
+    "name": "Tomoko Yamada",
+    "age": 53,
+    "gender": "Female",
+    "location": "Kyoto, Japan",
+    "bio": "Bonsai master and sustainable gardening blogger.",
+    "experiences": ["Bonsai cultivation", "Zen garden planning", "Eco-friendly gardening"],
+    "image": "https://img.freepik.com/free-photo/handsome-bearded-guy-posing-against-white-wall_273609-20597.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "active gardener",
+    "totalSharedTips": 26
+  },
+  {
+    "id": 7,
+    "name": "Jake Lawson",
+    "age": 37,
+    "gender": "Male",
+    "location": "Denver, CO",
+    "bio": "Mountain garden landscaper and educator.",
+    "experiences": ["Slope gardening", "Alpine flora", "Landscaping design"],
+    "image": "https://img.freepik.com/free-photo/smiling-young-caucasian-male-gardener-wearing-gardening-hat-holding-flowerpot-gardening-scissors-isolated-orange-wall-with-copy-space_141793-107921.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "inactive",
+    "totalSharedTips": 8
+  },
+  {
+    "id": 8,
+    "name": "Maria Rossi",
+    "age": 44,
+    "gender": "Female",
+    "location": "Rome, Italy",
+    "bio": "Loves container gardening in urban spaces.",
+    "experiences": ["Container gardening", "Indoor plant care", "Balcony garden design"],
+    "image": "https://img.freepik.com/free-photo/middle-aged-gardener-woman-apron-hat-holding-plant-hedge-clippers-looking-confident-smiling_141793-102376.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "inactive",
+    "totalSharedTips": 10
+  },
+  {
+    "id": 9,
+    "name": "Chen Wei",
+    "age": 29,
+    "gender": "Male",
+    "location": "Shanghai, China",
+    "bio": "Combines tech with traditional gardening methods.",
+    "experiences": ["IoT in gardening", "Smart irrigation", "Data-driven planting"],
+    "image": "https://img.freepik.com/free-photo/young-gardener-girl-apron-summer-hat-holding-hedge-clippers-potted-plant-with-smile-face-standing-orange-wall_141793-81824.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "inactive",
+    "totalSharedTips": 13
+  },
+  {
+    "id": 10,
+    "name": "Zara Khan",
+    "age": 35,
+    "gender": "Female",
+    "location": "Lahore, Pakistan",
+    "bio": "Promotes climate-resilient home gardens.",
+    "experiences": ["Drought-resistant planting", "Urban agriculture", "Resilient design techniques"],
+    "image": "https://img.freepik.com/free-photo/smiling-young-female-gardener-uniform-wearing-gardening-hat-holds-clippers-plant_141793-71225.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "status": "inactive",
+    "totalSharedTips": 17
+  }
+]

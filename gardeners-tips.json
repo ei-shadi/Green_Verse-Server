@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "How I Grow Tomatoes Indoors",
+    "plantType": "Tomato",
+    "difficulty": "Medium",
+    "description": "A step-by-step guide on growing juicy tomatoes on a sunny windowsill.",
+    "image": "https://plus.unsplash.com/premium_photo-1698433411256-b7a0aece3aef?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHRyZWUlMjBpbWdhfGVufDB8fDB8fHww0",
+    "category": "Plant Care",
+    "availability": "Public"
+  },
+  {
+    "id": 2,
+    "title": "Beginner’s Guide to Composting",
+    "plantType": "General",
+    "difficulty": "Easy",
+    "description": "Simple composting techniques for beginners using kitchen scraps and yard waste.",
+    "image": "https://img.freepik.com/free-photo/lonely-tropicaltree-valley-nelliyampathy-hills-kerala-india_181624-42442.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Composting",
+    "availability": "Public"
+  },
+  {
+    "id": 3,
+    "title": "Caring for Indoor Ferns",
+    "plantType": "Fern",
+    "difficulty": "Medium",
+    "description": "Everything you need to know to keep indoor ferns healthy and lush.",
+    "image": "https://img.freepik.com/premium-photo/big-green-tree-with-beautiful-branches-green-grass-field-isolated-white-background-lawn_1048944-21396477.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Plant Care",
+    "availability": "Public"
+  },
+  {
+    "id": 4,
+    "title": "DIY Vertical Garden Wall",
+    "plantType": "Mixed",
+    "difficulty": "Hard",
+    "description": "Build a stylish vertical garden perfect for small spaces or apartments.",
+    "image": "https://img.freepik.com/premium-photo/alone-tree-green-field_328046-12326.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Vertical Gardening",
+    "availability": "Public"
+  },
+  {
+    "id": 5,
+    "title": "Growing Herbs in Small Pots",
+    "plantType": "Herbs",
+    "difficulty": "Easy",
+    "description": "Grow basil, mint, and more in your kitchen with this compact herb gardening guide.",
+    "image": "https://img.freepik.com/free-photo/beautiful-natural-landscape_1112-205.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Plant Care",
+    "availability": "Public"
+  },
+  {
+    "id": 6,
+    "title": "Making Compost Tea for Plants",
+    "plantType": "General",
+    "difficulty": "Medium",
+    "description": "Learn to brew compost tea that will supercharge your garden’s health.",
+    "image": "https://img.freepik.com/free-vector/abstract-green-landscape-tree-background_1035-27087.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Composting",
+    "availability": "Public"
+  },
+  {
+    "id": 7,
+    "title": "Creating a Butterfly Garden",
+    "plantType": "Flowers",
+    "difficulty": "Easy",
+    "description": "Attract butterflies to your garden with these colorful flower choices.",
+    "image": "https://img.freepik.com/free-photo/beautiful-tree-middle-field-covered-with-grass-with-tree-line-background_181624-29267.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Plant Care",
+    "availability": "Public"
+  },
+  {
+    "id": 8,
+    "title": "Building a Raised Garden Bed",
+    "plantType": "Vegetables",
+    "difficulty": "Medium",
+    "description": "Construct a raised bed to improve soil drainage and plant health.",
+    "image": "https://img.freepik.com/free-photo/field-with-green-grass-trees_1136-208.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Vertical Gardening",
+    "availability": "Public"
+  },
+  {
+    "id": 9,
+    "title": "How to Prune Succulents",
+    "plantType": "Succulents",
+    "difficulty": "Easy",
+    "description": "Keep your succulents tidy and thriving with this pruning guide.",
+    "image": "https://img.freepik.com/premium-photo/natural-scenery-wetland-with-trees-fields-ponds-pocone-mato-grosso-brazil_491130-1244.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Plant Care",
+    "availability": "Private"
+  },
+  {
+    "id": 10,
+    "title": "Container Gardening on a Balcony",
+    "plantType": "Mixed",
+    "difficulty": "Medium",
+    "description": "Maximize your balcony space with clever container gardening strategies.",
+    "image": "https://img.freepik.com/free-photo/photorealistic-view-tree-nature-with-branches-trunk_23-2151478100.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Vertical Gardening",
+    "availability": "Private"
+  },
+  {
+    "id": 11,
+    "title": "Recycling Kitchen Waste in Your Garden",
+    "plantType": "General",
+    "difficulty": "Easy",
+    "description": "Turn banana peels and coffee grounds into plant gold.",
+    "image": "https://img.freepik.com/free-photo/photorealistic-view-tree-nature-with-branches-trunk_23-2151478048.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Composting",
+    "availability": "Private"
+  },
+  {
+    "id": 12,
+    "title": "Advanced Techniques for Orchid Blooming",
+    "plantType": "Orchid",
+    "difficulty": "Hard",
+    "description": "Master orchid care and learn the secrets of repeat blooming.",
+    "image": "https://img.freepik.com/free-photo/photorealistic-view-tree-nature-with-branches-trunk_23-2151478086.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Plant Care",
+    "availability": "Private"
+  },
+  {
+    "id": 13,
+    "title": "Building a Trellis for Climbing Beans",
+    "plantType": "Beans",
+    "difficulty": "Medium",
+    "description": "DIY a sturdy trellis to help your beans climb sky-high.",
+    "image": "https://img.freepik.com/free-photo/two-brown-trees_395237-252.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Vertical Gardening",
+    "availability": "Private"
+  },
+  {
+    "id": 14,
+    "title": "Worm Composting 101",
+    "plantType": "General",
+    "difficulty": "Hard",
+    "description": "Set up a worm bin and learn how vermicomposting can improve your soil.",
+    "image": "https://img.freepik.com/free-photo/photorealistic-view-tree-nature-with-branches-trunk_23-2151478081.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Composting",
+    "availability": "Private"
+  },
+  {
+    "id": 15,
+    "title": "Indoor Bonsai Tree Care",
+    "plantType": "Bonsai",
+    "difficulty": "Hard",
+    "description": "Maintain the health and shape of your indoor bonsai trees.",
+    "image": "https://img.freepik.com/free-photo/photorealistic-view-tree-nature-with-branches-trunk_23-2151478074.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Plant Care",
+    "availability": "Private"
+  },
+  {
+    "id": 16,
+    "title": "Vertical Gardening with Recycled Materials",
+    "plantType": "Mixed",
+    "difficulty": "Medium",
+    "description": "Create vertical gardens using recycled items like pallets and bottles.",
+    "image": "https://img.freepik.com/free-photo/photorealistic-view-tree-nature-with-branches-trunk_23-2151478080.jpg?uid=R201368869&ga=GA1.1.1347654874.1747927855&semt=ais_hybrid&w=740",
+    "category": "Vertical Gardening",
+    "availability": "Private"
+  }
+]

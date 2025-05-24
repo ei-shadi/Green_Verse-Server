@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Water Early, Not Often",
+    "description": "Water your plants early in the morning to reduce evaporation and help prevent diseases.",
+    "author": "Lily Green",
+    "likes": 152
+  },
+  {
+    "id": 2,
+    "title": "Compost Kitchen Scraps",
+    "description": "Use vegetable peels, eggshells, and coffee grounds to make rich compost for your garden.",
+    "author": "Sam Oak",
+    "likes": 139
+  },
+  {
+    "id": 3,
+    "title": "Attract Pollinators",
+    "description": "Plant lavender, sunflowers, and wildflowers to attract bees and butterflies.",
+    "author": "Nina Bloom",
+    "likes": 187
+  },
+  {
+    "id": 4,
+    "title": "Rotate Your Crops",
+    "description": "Prevent soil nutrient depletion and pests by rotating crops each season.",
+    "author": "Tom Fields",
+    "likes": 125
+  },
+  {
+    "id": 5,
+    "title": "Use Mulch",
+    "description": "Mulching retains moisture, suppresses weeds, and improves soil quality.",
+    "author": "Ava Garden",
+    "likes": 164
+  },
+  {
+    "id": 6,
+    "title": "DIY Natural Pest Control",
+    "description": "Use neem oil or garlic spray to keep pests away without harming your plants.",
+    "author": "Jack Sprout",
+    "likes": 144
+  }
+]
